@@ -1,4 +1,4 @@
-# Hi, I'm Harinadh J S 👋
+# Hi, I'm Harinadh J S ⭐
 
 **Civil Engineering Student | Vibe Coder | Notion Template Creator**
 
